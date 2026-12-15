@@ -1,13 +1,22 @@
 {
   "name": "chi-vinh-devops-portfolio",
-  "version": "1.0.0",
+  "version": "2.0.0",
   "private": true,
   "type": "module",
-  "description": "Website portfolio cá nhân dành cho Chí Vĩnh — DevOps Engineer",
+  "description": "Website portfolio cá nhân kèm khu vực quản trị đăng video đa nền tảng (Facebook Reels, YouTube, TikTok)",
   "scripts": {
-    "dev": "vite",
+    "dev": "node server/dev.js",
+    "dev:web": "vite",
+    "dev:api": "node --watch server/index.js",
     "build": "vite build",
-    "preview": "vite preview"
+    "preview": "vite preview",
+    "start": "node server/index.js",
+    "hash-password": "node server/scripts/hash-password.js"
+  },
+  "dependencies": {
+    "dotenv": "^16.4.7",
+    "express": "^4.21.2",
+    "multer": "^2.5.0"
   },
   "devDependencies": {
     "vite": "^6.2.0"
