@@ -3,19 +3,12 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>Chí Vĩnh — DevOps Engineer</title>
+    <title>VINHSTACK Video Studio — Đăng video đa nền tảng</title>
     <meta
       name="description"
-      content="Trang giới thiệu cá nhân của Chí Vĩnh, DevOps Engineer — hướng tới tự động hóa quy trình, xây dựng hạ tầng tin cậy và vận hành hệ thống rõ ràng."
+      content="Ứng dụng quản trị tải video một lần và đăng chéo độc lập lên Facebook Reels (Page), YouTube và TikTok qua các API chính thức."
     />
-    <meta name="theme-color" content="#0c1219" />
-    <meta property="og:type" content="website" />
-    <meta property="og:locale" content="vi_VN" />
-    <meta property="og:title" content="Chí Vĩnh — DevOps Engineer" />
-    <meta
-      property="og:description"
-      content="Trang giới thiệu cá nhân của Chí Vĩnh, DevOps Engineer — hướng tới tự động hóa quy trình, xây dựng hạ tầng tin cậy và vận hành hệ thống rõ ràng."
-    />
+    <meta name="theme-color" content="#0b1017" />
     <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
@@ -26,12 +19,11 @@
     <script>
       (function () {
         try {
-          var saved = localStorage.getItem('portfolio-theme');
-          if (saved === 'light' || saved === 'dark') {
-            document.documentElement.setAttribute('data-theme', saved);
-          } else {
-            document.documentElement.setAttribute('data-theme', 'dark');
-          }
+          var saved = localStorage.getItem('studio-theme');
+          document.documentElement.setAttribute(
+            'data-theme',
+            saved === 'light' || saved === 'dark' ? saved : 'dark',
+          );
         } catch (e) {
           document.documentElement.setAttribute('data-theme', 'dark');
         }
@@ -39,30 +31,24 @@
     </script>
   </head>
   <body>
-    <a class="skip-link" href="#noi-dung-chinh">Bỏ qua đến nội dung chính</a>
-
+    <a class="skip-link" href="#studio-main">Bỏ qua đến nội dung chính</a>
     <div id="app"></div>
-
     <noscript>
       <div
         style="
-          max-width: 720px;
+          max-width: 680px;
           margin: 3rem auto;
           padding: 1.5rem;
           font-family: sans-serif;
-          color: #edf2f7;
-          background: #121b25;
+          color: #eef3f8;
+          background: #121a24;
           border-radius: 12px;
         "
       >
-        <h1>Chí Vĩnh — DevOps Engineer</h1>
-        <p>
-          Trình duyệt đang tắt JavaScript. Vui lòng bật JavaScript để hiển thị
-          đầy đủ nội dung trang portfolio cá nhân.
-        </p>
+        <h1>VINHSTACK Video Studio</h1>
+        <p>Vui lòng bật JavaScript để sử dụng ứng dụng tải và đăng video đa nền tảng.</p>
       </div>
     </noscript>
-
-    <script type="module" src="/src/main.js"></script>
+    <script type="module" src="/src/app.js"></script>
   </body>
 </html>

@@ -1,9 +1,9 @@
 {
-  "name": "chi-vinh-devops-portfolio",
-  "version": "2.0.0",
+  "name": "vinhstack-video-publisher",
+  "version": "2.1.0",
   "private": true,
   "type": "module",
-  "description": "Website portfolio cá nhân kèm khu vực quản trị đăng video đa nền tảng (Facebook Reels, YouTube, TikTok)",
+  "description": "Ứng dụng web chuyên tải video một lần và đăng chéo lên Facebook Reels (Page), YouTube và TikTok qua API chính thức",
   "scripts": {
     "dev": "node server/dev.js",
     "dev:web": "vite",
@@ -16,7 +16,7 @@
   "dependencies": {
     "dotenv": "^16.4.7",
     "express": "^4.21.2",
-    "multer": "^2.5.0"
+    "multer": "^2.0.0"
   },
   "devDependencies": {
     "vite": "^6.2.0"

@@ -294,7 +294,7 @@ app.post('/api/admin/logout', requireAdminAuth, requireCsrf, (req, res) => {
 app.get('/api/oauth/:platform/callback', async (req, res) => {
   const platform = req.params.platform;
   const redirectAdmin = (params) => {
-    const u = new URL('/admin/', config.appBaseUrl);
+    const u = new URL('/', config.appBaseUrl);
     Object.entries(params).forEach(([k, v]) => u.searchParams.set(k, String(v)));
     return res.redirect(302, u.toString());
   };
@@ -947,11 +947,8 @@ app.post('/api/admin/jobs/:id/retry', requireAdminAuth, requireCsrf, (req, res) 
 // ---------------------------------------------------------------------------
 if (fs.existsSync(distDir)) {
   app.use(express.static(distDir));
-  app.get('/admin', (_req, res) => {
-    res.redirect(301, '/admin/');
-  });
-  app.get('/admin/', (_req, res) => {
-    res.sendFile(join(distDir, 'admin', 'index.html'));
+  app.get(['/admin', '/admin/'], (_req, res) => {
+    res.redirect(301, '/');
   });
 }
 

@@ -1,4 +1,4 @@
-name: Deploy Portfolio to GitHub Pages
+name: Deploy Video Studio to GitHub Pages
 
 on:
   push:
