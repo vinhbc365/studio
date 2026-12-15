@@ -1,6 +1,6 @@
 /**
  * =============================================================================
- * CẤU HÌNH NỘI DUNG PORTFOLIO — CHÍ VĨNH (DEVOPS ENGINEER)
+ * CẤU HÌNH NỘI DUNG PORTFOLIO — VINHSTACK (DEVOPS ENGINEER)
  * =============================================================================
  * Toàn bộ thông tin cá nhân, kỹ năng, dự án, định hướng và liên hệ đều được
  * gom về tệp này để bạn dễ dàng cập nhật trước khi công khai website.
@@ -15,7 +15,7 @@
 export const portfolioData = {
   /** Thông tin cơ bản & Metadata SEO */
   profile: {
-    name: 'Chí Vĩnh',
+    name: 'VINHSTACK',
     role: 'DevOps Engineer',
     /**
      * Đường dẫn ảnh đại diện (tùy chọn).
@@ -24,10 +24,10 @@ export const portfolioData = {
      * chữ và đồ họa hạ tầng trừu tượng.
      */
     avatarUrl: '',
-    avatarAlt: 'Ảnh chân dung của Chí Vĩnh',
-    siteTitle: 'Chí Vĩnh — DevOps Engineer',
+    avatarAlt: 'Ảnh chân dung của VINHSTACK',
+    siteTitle: 'VINHSTACK — DevOps Engineer',
     siteDescription:
-      'Trang giới thiệu cá nhân của Chí Vĩnh, DevOps Engineer — hướng tới tự động hóa quy trình, xây dựng hạ tầng tin cậy và vận hành hệ thống rõ ràng.',
+      'Trang giới thiệu cá nhân của VINHSTACK, DevOps Engineer — hướng tới tự động hóa quy trình, xây dựng hạ tầng tin cậy và vận hành hệ thống rõ ràng.',
     /**
      * URL thật của website sau khi triển khai (tùy chọn, dùng cho Open Graph).
      * Giữ dạng placeholder nếu chưa có tên miền.
@@ -38,7 +38,7 @@ export const portfolioData = {
   /** Phần mở đầu (Hero) */
   hero: {
     eyebrow: 'DevOps Engineer',
-    headline: 'Chí Vĩnh',
+    headline: 'VINHSTACK',
     /**
      * Viết theo hướng định hướng nghề nghiệp — không khẳng định thành tích chưa xác minh.
      */
@@ -69,7 +69,7 @@ export const portfolioData = {
     sampleNotice:
       'Đoạn nội dung dưới đây là khung giới thiệu mẫu. Hãy chỉnh sửa lại theo trải nghiệm và mục tiêu cá nhân của bạn trong src/data/portfolio.js.',
     paragraphs: [
-      'Tôi là Chí Vĩnh, đang làm việc và phát triển theo hướng DevOps Engineer. Tôi quan tâm đến việc thu hẹp khoảng cách giữa phát triển phần mềm và vận hành hệ thống thông qua tự động hóa, tiêu chuẩn hóa môi trường và quy trình rõ ràng.',
+      'Tôi là VINHSTACK, đang làm việc và phát triển theo hướng DevOps Engineer. Tôi quan tâm đến việc thu hẹp khoảng cách giữa phát triển phần mềm và vận hành hệ thống thông qua tự động hóa, tiêu chuẩn hóa môi trường và quy trình rõ ràng.',
       '[Chỗ cần thay bằng câu chuyện của bạn] — Bạn có thể chia sẻ ngắn gọn về cách tiếp cận khi xử lý sự cố, thói quen viết tài liệu vận hành hoặc lý do bạn lựa chọn theo đuổi mảng hạ tầng và DevOps.',
       '[Chỗ cần thay bằng mục tiêu nghề nghiệp] — Mô tả định hướng sắp tới của bạn, ví dụ: nâng cao năng lực thiết kế hạ tầng cloud an toàn, tối ưu quy trình CI/CD và cải thiện khả năng quan sát hệ thống.',
     ],
@@ -261,7 +261,7 @@ export const portfolioData = {
     sectionSubtitle:
       'Rất sẵn lòng trao đổi về cơ hội công việc, dự án hạ tầng hoặc các chủ đề liên quan đến DevOps.',
     note: 'Trang tĩnh này không sử dụng biểu mẫu gửi dữ liệu khi chưa có backend. Bạn có thể liên hệ trực tiếp qua các kênh đã cấu hình bên dưới.',
-    email: 'YOUR_EMAIL',
+    email: 'vinhstack@gmail.com',
     links: [
       {
         id: 'github',
